@@ -127,6 +127,7 @@ export default defineConfig({
             { text: 'Overview', link: '/organizations/' },
             { text: 'Tool Policies', link: '/organizations/tool-policies' },
             { text: 'Audit Log & Streaming', link: '/organizations/audit-log' },
+            { text: 'External Decision Before Each Action', link: '/organizations/decision-hook' },
             { text: 'Org API', link: '/organizations/org-api' },
           ],
         },

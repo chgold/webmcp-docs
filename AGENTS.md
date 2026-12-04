@@ -9,7 +9,7 @@ Some interfaces **are** exposed on purpose to outside systems, and those are doc
 - **Org API** (`/api/org/v1`, workspace Org API keys) — `organizations/org-api.md`
 - **SCIM 2.0** (`/api/scim/v2`, workspace SCIM tokens) — `organizations/scim.md`
 - **Single sign-on** endpoints an identity provider is configured with (OIDC redirect URI, SAML ACS, entity ID, SP metadata) — `organizations/sso.md`
-- **Outgoing** formats goldnat sends to customers' systems: audit streaming (webhook signature, Splunk HEC, Datadog) — `organizations/audit-log.md`; agent webhook triggers — `guides/webhooks.md`
+- **Outgoing** formats goldnat sends to customers' systems: audit streaming (webhook signature, Splunk HEC, Datadog) — `organizations/audit-log.md`; the Enterprise external decision request before each action (owner-approved 2026-12-04) — `organizations/decision-hook.md`; agent webhook triggers — `guides/webhooks.md`
 - **Servio** (what site owners implement) — `site-owners/`
 
 **Do NOT:**
