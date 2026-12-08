@@ -53,6 +53,21 @@ This means even if the database is compromised, tokens remain unreadable without
 
 The vault page shows the status badge next to each site. Expired tokens need to be updated manually (for Bearer tokens) or will be refreshed automatically (for OAuth tokens with a valid refresh token).
 
+## Approving Sensitive Actions
+
+Some actions cannot be undone or involve money, such as deleting a post, refunding an order or cancelling a subscription. The site does not run them when the AI asks. It holds the action and asks you first.
+
+- **On sites that support approval in the chat**, a card appears in the conversation with **Approve** and **Decline**. Choose **Remember my approval** to let the same action, or all actions of that kind on this site, run without asking for a while: **for 1 hour**, **for today**, **for this conversation** or **until I cancel it**. The site decides which of these it offers, and some actions involving money can only be remembered one at a time.
+- **On other sites**, the card links to the site, where you confirm while signed in.
+
+While one action waits for your decision, the AI does not send further changes to the same site. If you approve and choose to remember, the waiting changes can run under the same permission.
+
+### Remembered Permissions
+
+Open **Remembered permissions** (the shield button on a site's row) to see what this site lets goldnat run without asking, to cancel a permission, or to allow a new one. Allowing a new one opens the site in a new tab, where you approve while signed in. Permissions for a conversation end when the conversation is deleted, and the site ends them after 24 hours at most.
+
+The site still checks your own permissions on every call. A remembered permission never lets the AI do more than you can do yourself.
+
 ## Editing and Deleting
 
 ### Update Token
